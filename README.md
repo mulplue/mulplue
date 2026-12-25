@@ -1,11 +1,9 @@
 <h1 align="center">Hi 👋 I'm Jiahe Chen</h1>
-<h3 align="center">First-year Ph.D. student at Shanghai AI Lab & Zhejiang University</h3>
+<h3 align="center">A Third-year Ph.D. student at Zhejiang University</h3>
 
-- 🔭 I’m currently working at OpenRobotLab@[**Shanghai AI Lab**](https://www.shlab.org.cn/)
+- 📄 My Homepage: **https://jiahe-chen.cn/**
 
-- 📄 Welcome to visit my [**Homepage**](https://jiahe-chen.cn/)
-
-- 📫 How to reach me **chenjiahe@pjlab.org.cn**
+- 📫 My email address: **jiahe-chen@zju.edu.cn**
 
 
 <!-- <h3 align="left">Languages and Tools:</h3>
