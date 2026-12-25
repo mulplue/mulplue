@@ -1,8 +1,8 @@
-Hi 👋 I'm Jiahe Chen, a third-year Ph.D. student at Zhejiang University
+Hi, I'm Jiahe Chen, a third-year Ph.D. student at Zhejiang University.
 
-- 📄 My Homepage: **https://jiahe-chen.cn/**
+- My Homepage: **https://jiahe-chen.cn/**
 
-- 📫 My email address: **jiahe-chen@zju.edu.cn**
+- My email address: **jiahe-chen@zju.edu.cn**
 
 
 <!-- <h3 align="left">Languages and Tools:</h3>
