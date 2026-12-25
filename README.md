@@ -1,5 +1,4 @@
-<h1 align="center">Hi 👋 I'm Jiahe Chen</h1>
-<h3 align="center">A Third-year Ph.D. student at Zhejiang University</h3>
+Hi 👋 I'm Jiahe Chen, a third-year Ph.D. student at Zhejiang University
 
 - 📄 My Homepage: **https://jiahe-chen.cn/**
 
